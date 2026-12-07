@@ -158,11 +158,14 @@ plt.show()
 <img width="457" height="420" alt="564203756-5c909f8c-9ced-4f7e-8c0f-c53115d87f26" src="https://github.com/user-attachments/assets/030e5392-ff23-4ad6-8587-e2bb404a792e" />
 
 ## Summary:
-This program uses the Matplotlib library in Python to perform different data visualization techniques. It creates various plots to represent data graphically and understand patterns, trends and distributions.
-
-The following visualizations are implemented:
-
-1.Line Plot: Shows changes in data using lines. 2.Scatter Plot: Displays the relationship between two variables. 3.Pie Chart: Represents data as percentages or proportions. 4.Area Chart: Shows trends using filled areas. 5.Bar Chart: Compares values across different categories. 6.Histogram: Displays the frequency distribution of data. 7.Box Plot: Shows data distribution, median, quartiles and outliers.
-
+Scatter Plot: Represents the relationship between two variables using points and helps identify patterns and correlations.
+2D Plot: Displays data points on X and Y axes to understand how one variable changes with another.
+Subplots: Display multiple graphs in a single figure, making it easy to compare different visual representations.
+Sine and Cosine Waves: Represent periodic and repeating patterns using trigonometric functions.
+Bar Graph: Compares values across different categories using rectangular bars.
+Histogram: Shows the frequency distribution of numerical data and helps understand how values are distributed.
+Box Plot: Displays the median, quartiles, spread of data, and potential outliers.
+Pie Chart: Represents the proportions of different categories as slices of a circle, making it useful for understanding percentages.
+Overall, Matplotlib: Is used to visualize data graphically, identify patterns, compare values, and understand distributions more easily than by examining raw data.
 # Result:
 hus, all the data visualization techniques of matplotlib has been implemented.
